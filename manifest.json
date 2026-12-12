@@ -1,0 +1,26 @@
+{
+  "name": "Sandro Stream PLUS",
+  "short_name": "Sandro+",
+  "description": "Player streaming IPTV Platinum Edition con canali italiani, registrazione e gestione playlist",
+  "start_url": "./tvx.html",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#e50914",
+  "orientation": "any",
+  "scope": "./",
+  "lang": "it",
+  "categories": ["entertainment", "tv"],
+  "icons": [
+    {
+      "src": "icone/sandro-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone/sandro-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
